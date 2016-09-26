@@ -4,13 +4,14 @@ To get your own Project-Pages instance up and running:
 
 2) On the front page, click on the "New Project-Pages" button.
 
-![](https://projectpages.github.io/images/NewButton.PNG)
+![](https://github.com/projectpages/projectpages.github.io/blob/master/images/NewButton.PNG)
 
 3) This will open a new tab in GitHub prompting you to choose an account to fork Project-Pages to. Choose an account, wait for the forking to finish, then close this tab.
 
 4) Refresh the Project-Pages Editor page after 30 seconds to see your new instance. The following card should appear on the editor.
 
-![](https://projectpages.github.io/images/ProjectCard.PNG)
+![](https://github.com/projectpages/projectpages.github.io/blob/master/images/ProjectCard.PNG)
 
 It may take up to 4-5 minutes for your new Project-Pages instance to appear on your account. Keep refreshing every 1-2 minutes.
+
 
