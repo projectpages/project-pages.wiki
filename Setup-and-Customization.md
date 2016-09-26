@@ -40,6 +40,12 @@ description: "DESCRIPTION OF YOUR BLOG"
 url: "https://USERNAME.github.io"
 ```
 
+After changing these, click on the save button on the right, then click commit.
+
+![](https://github.com/projectpages/projectpages.github.io/blob/master/images/save.PNG)
+
+You are now set to use your blog. Checkout the creating content sections of the wiki for guides and tips.
+
 ## Secondary Parameters
 
 ```
