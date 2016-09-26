@@ -14,4 +14,4 @@ To get your own Project-Pages instance up and running:
 
 It may take up to 4-5 minutes for your new Project-Pages instance to appear on your account. Keep refreshing every 1-2 minutes.
 
-
+Click on the URL/Globe icon on your "project-pages" card to go to your newly minted instance. At this point it will be identical to the demo page.
