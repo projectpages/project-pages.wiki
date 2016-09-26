@@ -37,6 +37,6 @@ This will direct you back to GitHub. This page will look different in different 
 
 Once you do, when they login to [Project-Pages Editor](http://projectpages.github.io/project-pages-editor/) with their account, they should see a blue card (blue meaning they don't own the blog) with the repository name on it:
 
-![](https://github.com/projectpages/projectpages.github.io/blob/master/images/BlueProjectCard.png)
+![](https://github.com/projectpages/projectpages.github.io/blob/master/images/BlueProjectCard.PNG)
 
 Users can interact with a blue card the same way as they do with a red card, with the exception of adding collaborators.
