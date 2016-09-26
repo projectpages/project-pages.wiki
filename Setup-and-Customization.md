@@ -10,13 +10,13 @@ For now, we will start with the following file:
 
 ![](https://github.com/projectpages/projectpages.github.io/blob/master/images/ConfigGile.PNG)
 
-Click on this file to open it in the editor. You will see a long file filled with setup settings. Don't worry, you only need to change 3 lines here for a basic setup. File is formatted in a straightforward way: blue strings are parameter names, and black text is their value. So the following line:
+Click on this file to open it in the editor. You will see a long file filled with setup settings. Don't worry, you only need to change 3 lines here for a basic setup. The file is formatted in a straightforward way: blue strings are parameter names, and black text is their value. So the following line:
 
 ```
 title: Project Pages
 ```
 
-is saying that the title of this project-pages instance is "Project-Pages". You can change this to any other name. Now lets break down this file in to three sections and examine their functionality.
+is saying that the title of this project-pages instance is "Project-Pages". You can change this to any other name. Now let's break down this file into three sections and examine their functionality.
 
 ## Site Settings
 
@@ -54,9 +54,9 @@ These parameters control the following:
 
 * **baseurl:**  this is the name of your repository which is `/project-pages` by default. If you setup your instance using another method than forking like duplication/mirroring, or you changed the name of your repository, change this accordingly. 
 
-* **header-img:**  Url to the image you want to display at the header. If you want to use another header image that reflects your blog, insert the url to that image. This can be a link to a webpage, dropbox, flickr etc image, as long as it is public.
+* **header-img:**  Url to the image you want to display at the header. If you want to use another header image that reflects your blog, insert the url to that image. This can be a link to a webpage, dropbox, Flickr etc image, as long as it is public.
 
-* **headercolor:** Change this to change the color of the title and description texts. This might be necessary if you change the header image, due to visibility reasons. You can google search "html color picker" and use a webservice to chose the color in the hex format.
+* **headercolor:** Change this to change the color of the title and description texts. This might be necessary if you change the header image, due to visibility reasons. You can google search "html color picker" and use a webservice to choose the color in the hex format.
 
 * **logo:** Changes the logo at the header. 
 
