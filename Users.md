@@ -6,7 +6,7 @@ The information here is managed through a file in the _data folder. To edit this
 
 ![](https://github.com/projectpages/projectpages.github.io/blob/master/images/folders.PNG)
 
-Navigate to the `_data` fodler, then click on `members.yml`. The information here is formatted similarly to the config file you edited earlier. Here is the correspondance between the parameters here and what they display on the blog:
+Navigate to the `_data` folder, then click on `members.yml`. The information here is formatted similarly to the config file you edited earlier. Here is the correspondence between the parameters here and what they display on the blog:
 
 ```
 - name: Ahmet Cecen
@@ -23,7 +23,7 @@ Navigate to the `_data` fodler, then click on `members.yml`. The information her
 
 The only remaining parameter is `visible`, which you can use to have hidden members in the blog. If you change this to `visible: false`, the information for this member will not appear on the "Members" page in the blog. 
 
-Every member starts with a dash, so you an delete members by deleting the entire section, or you can copy and paste it to create new members. 
+Every member starts with a dash, so you can delete members by deleting the entire section, or you can copy and paste it to create new members. 
 
 ## Adding Collaborators
 
@@ -35,7 +35,7 @@ This will direct you back to GitHub. This page will look different in different 
 
 ![](https://github.com/projectpages/projectpages.github.io/blob/master/images/collab.PNG)
 
-Once you do, when they login to [Project-Pages Editor](http://projectpages.github.io/project-pages-editor/) with their account, they should see a blue card (blue meaning they don't own the blog) with the repository name on it:
+Once you do, when they log in to [Project-Pages Editor](http://projectpages.github.io/project-pages-editor/) with their account, they should see a blue card (blue meaning they don't own the blog) with the repository name on it:
 
 ![](https://github.com/projectpages/projectpages.github.io/blob/master/images/BlueProjectCard.PNG)
 
