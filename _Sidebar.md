@@ -1,7 +1,11 @@
 ## Installation
+
 [Getting Started](https://github.com/projectpages/project-pages/wiki/Getting-Started)
+
 [Setup and Customization](https://github.com/projectpages/project-pages/wiki/Setup-and-Customization)
+
 [Users](https://github.com/projectpages/project-pages/wiki/Users)
+
 ## Adding Content
 
 
