@@ -1,3 +1,5 @@
+![](https://github.com/projectpages/projectpages.github.io/blob/master/Project-Pages-New-Logo-Square.png)
+
 ## Installation
 
 * [Getting Started](https://github.com/projectpages/project-pages/wiki/Getting-Started)
