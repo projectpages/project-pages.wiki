@@ -1,4 +1,4 @@
-[For questions, comments, requests etc, visit the Gitter room and leave a note.](https://gitter.im/projectpages/Comments-Requests-Help)
+## [For questions, comments, requests etc, visit the Gitter room and leave a note.](https://gitter.im/projectpages/Comments-Requests-Help)
 
 ## **ahmetcecen >> This section proved an ineffective way to communicate, as I have no way of being notified. Please try the above Gitter room instead.**
 
