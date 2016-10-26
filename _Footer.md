@@ -1,5 +1,7 @@
 [For questions, comments, requests etc, visit the Gitter room and leave a note.](https://gitter.im/projectpages/Comments-Requests-Help)
 
+## **ahmetcecen >> This section proved an ineffective way to communicate, as I have no way of being notified. Please try the above Gitter room instead.**
+
 ### Depreciated
 
 How can I add collaborators to organization project?
@@ -10,4 +12,3 @@ My project is shown on Project Pages Editor, however, it doesn't show collaborat
 
 However, the procedure outlined in the [help](https://github.com/projectpages/project-pages/wiki/Users) should work for organizations (and it does for me). Maybe if you share some more details on the Gitter page, like a screenshot, or send me an email, I can look into it further.
 
-ahmetcecen >> This proved an ineffective way to communicate, as I have no way of being notified. I will explore other options
